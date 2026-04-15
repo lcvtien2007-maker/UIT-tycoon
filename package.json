@@ -1,0 +1,16 @@
+{
+  "name": "uit-tycoon",
+  "version": "1.0.0",
+  "description": "UIT Tycoon — 20th Anniversary Edition | TIGANE Studio",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --port 4173"
+  },
+  "dependencies": {
+    "phaser": "^3.60.0"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
